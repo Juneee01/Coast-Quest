@@ -1,0 +1,6 @@
+{
+  "name": "CoastQuest Mombasa",
+  "description": "Discover Mombasa beaches, cultural heritage, Swahili dining, smart itineraries, and live coastal maps tailored to your trip.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
